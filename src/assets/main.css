@@ -1,0 +1,261 @@
+/* =========================================================
+   KUBIKEL — token desain global (Modul 2: sistem ruang & grid)
+   Palet diambil dari material kantor: lantai, partisi kubikel,
+   meja kayu, sticky note, dan lampu indikator perangkat.
+   ========================================================= */
+:root {
+  /* Warna dasar */
+  --c-floor: #eef1f4; /* lantai kantor di bawah lampu neon */
+  --c-paper: #ffffff; /* kertas dokumen */
+  --c-ink: #1f2a44; /* tinta / partisi navy */
+  --c-ink-soft: #4a5672;
+  --c-partition: #5b7c8d; /* kain partisi kubikel */
+  --c-partition-soft: #dbe5ea;
+  --c-wood: #c89b6d; /* meja kayu */
+  --c-wood-dark: #a37a50;
+  --c-note: #f6d55c; /* sticky note */
+  --c-note-soft: #fbefb8;
+  --c-led: #2e9e6a; /* lampu indikator aktif */
+  --c-led-soft: #dcf1e6;
+  --c-alert: #c8443b; /* galat */
+  --c-alert-soft: #fbe6e4;
+  --c-line: #cfd6de;
+
+  /* Tipografi */
+  --font-display: 'Archivo', 'Arial Narrow', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Skala tipe (rasio 1.25) */
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.25rem;
+  --fs-lg: 1.563rem;
+  --fs-xl: 1.953rem;
+  --fs-2xl: 2.441rem;
+  --fs-3xl: clamp(2.2rem, 5vw, 3.6rem);
+
+  /* Skala ruang (kelipatan 4/8) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Radius berbeda sesuai benda: kertas tajam, perangkat membulat */
+  --radius-paper: 2px;
+  --radius-device: 10px;
+  --radius-pill: 999px;
+
+  --shadow-paper: 0 1px 0 var(--c-line), 0 6px 14px -8px rgba(31, 42, 68, 0.35);
+  --shadow-lift: 0 14px 30px -14px rgba(31, 42, 68, 0.45);
+
+  --container: 1180px;
+  --nav-h: 68px;
+}
+
+/* Mode "lampu dimatikan" (Modul 4: state + watch → localStorage) */
+[data-theme='dark'] {
+  --c-floor: #161d2e;
+  --c-paper: #202a40;
+  --c-ink: #e9edf3;
+  --c-ink-soft: #aab4c6;
+  --c-partition: #7fa3b5;
+  --c-partition-soft: #2a374f;
+  --c-wood: #8c6a48;
+  --c-wood-dark: #6f5338;
+  --c-note-soft: #4a4227;
+  --c-led-soft: #1d3a30;
+  --c-alert-soft: #45272a;
+  --c-line: #33405a;
+  --shadow-paper: 0 1px 0 #0d1220, 0 6px 14px -8px rgba(0, 0, 0, 0.6);
+  --shadow-lift: 0 14px 30px -14px rgba(0, 0, 0, 0.7);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* wajib: mencegah horizontal scroll */
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--c-floor);
+  color: var(--c-ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  margin: 0 0 var(--space-4);
+  letter-spacing: -0.01em;
+}
+h1 {
+  font-size: var(--fs-3xl);
+  font-weight: 800;
+}
+h2 {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+}
+h3 {
+  font-size: var(--fs-md);
+  font-weight: 700;
+}
+p {
+  margin: 0 0 var(--space-4);
+  max-width: 68ch;
+}
+a {
+  color: inherit;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--c-note);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+.section {
+  padding-block: var(--space-16);
+}
+
+.lead {
+  font-size: var(--fs-md);
+  color: var(--c-ink-soft);
+}
+
+.muted {
+  color: var(--c-ink-soft);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Grid adaptif (Modul 2: auto-fill tanpa media query) */
+.grid-auto {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+}
+
+/* Skeleton shimmer (Modul 6: loading state) */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--c-partition-soft) 0%,
+    var(--c-paper) 50%,
+    var(--c-partition-soft) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.3s linear infinite;
+  border-radius: var(--radius-paper);
+}
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Form dasar */
+.field {
+  display: grid;
+  gap: var(--space-2);
+}
+.field label {
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1.5px solid var(--c-line);
+  border-radius: var(--radius-paper);
+  background: var(--c-paper);
+  transition: border-color 0.2s ease;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--c-partition);
+  box-shadow: 0 0 0 3px var(--c-partition-soft);
+}
+.field.has-error input,
+.field.has-error select,
+.field.has-error textarea {
+  border-color: var(--c-alert);
+}
+.field-hint {
+  font-size: var(--fs-sm);
+  color: var(--c-ink-soft);
+  margin: 0;
+}
+.field-error {
+  font-size: var(--fs-sm);
+  color: var(--c-alert);
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
