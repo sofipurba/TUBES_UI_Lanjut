@@ -1,6 +1,10 @@
+<script setup>
+import { useTheme } from '@/composables/useTheme'
+
+// Memanggil useTheme sekali di root agar atribut data-theme langsung terpasang.
+useTheme()
+</script>
+
 <template>
-  <main style="font-family: sans-serif; padding: 40px">
-    <h1>Kubikel</h1>
-    <p>Kerangka Vue siap. Fitur menyusul per issue.</p>
-  </main>
+  <RouterView />
 </template>
