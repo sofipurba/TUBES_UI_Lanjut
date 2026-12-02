@@ -20,6 +20,9 @@
   --c-alert: #c8443b; /* galat */
   --c-alert-soft: #fbe6e4;
   --c-line: #cfd6de;
+  --c-clock-bg: #1f2a44; /* kotak jam di navbar */
+  --c-footer-bg: #1f2a44;
+  --c-footer-ink: #eef1f4;
 
   /* Tipografi */
   --font-display: 'Archivo', 'Arial Narrow', sans-serif;
@@ -62,6 +65,9 @@
 
 /* Mode "lampu dimatikan" (Modul 4: state + watch → localStorage) */
 [data-theme='dark'] {
+  --c-clock-bg: #0f1422;
+  --c-footer-bg: #0f1422;
+  --c-footer-ink: #e9edf3;
   --c-floor: #161d2e;
   --c-paper: #202a40;
   --c-ink: #e9edf3;
