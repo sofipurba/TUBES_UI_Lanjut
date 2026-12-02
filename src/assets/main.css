@@ -23,6 +23,8 @@
   --c-clock-bg: #1f2a44; /* kotak jam di navbar */
   --c-footer-bg: #1f2a44;
   --c-footer-ink: #eef1f4;
+  --c-on-note: #1f2a44; /* teks di atas sticky note, tetap gelap di kedua tema */
+  --c-on-accent: #ffffff; /* teks di atas warna aksen (tombol danger, badge partisi) */
 
   /* Tipografi */
   --font-display: 'Archivo', 'Arial Narrow', sans-serif;
