@@ -25,6 +25,12 @@
   --c-footer-ink: #eef1f4;
   --c-on-note: #1f2a44; /* teks di atas sticky note, tetap gelap di kedua tema */
   --c-on-accent: #ffffff; /* teks di atas warna aksen (tombol danger, badge partisi) */
+  /* Rail ruang server selalu gelap, di kedua tema */
+  --c-rail: #1b2233;
+  --c-rail-ink: #e9edf3;
+  --c-rail-muted: #aab4c6;
+  --c-rail-hover: #2b3954;
+  --c-rail-line: #33405a;
 
   /* Tipografi */
   --font-display: 'Archivo', 'Arial Narrow', sans-serif;
