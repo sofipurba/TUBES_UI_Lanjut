@@ -1,12 +1,27 @@
 <script setup>
-// STUB: diganti dengan versi asli dari issue Toggle tampilan (#16).
+import ProjectRow from './ProjectRow.vue'
 defineProps({
   projects: { type: Array, required: true },
-  getMember: { type: Function, default: null },
+  getMember: { type: Function, required: true },
 })
 defineEmits(['open'])
 </script>
 
 <template>
-  <p class="muted">Tampilan daftar akan tersedia setelah issue #16 selesai.</p>
+  <div class="list">
+    <ProjectRow
+      v-for="p in projects"
+      :key="p.id"
+      :project="p"
+      :member="getMember(p.memberId)"
+      @open="$emit('open', $event)"
+    />
+  </div>
 </template>
+
+<style scoped>
+.list {
+  display: grid;
+  gap: var(--space-3);
+}
+</style>
