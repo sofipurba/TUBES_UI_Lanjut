@@ -1,12 +1,20 @@
 <script setup>
-// STUB: diganti dengan versi asli dari issue Arsip proyek (#13).
+import ProjectCard from './ProjectCard.vue'
 defineProps({
-  projects: { type: Array, default: () => [] },
-  getMember: { type: Function, default: null },
+  projects: { type: Array, required: true },
+  getMember: { type: Function, required: true },
 })
 defineEmits(['open'])
 </script>
 
 <template>
-  <p class="muted">Proyek pilihan akan tampil setelah issue Arsip proyek selesai.</p>
+  <div class="grid-auto">
+    <ProjectCard
+      v-for="p in projects"
+      :key="p.id"
+      :project="p"
+      :member="getMember(p.memberId)"
+      @open="$emit('open', $event)"
+    />
+  </div>
 </template>
