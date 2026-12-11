@@ -1,0 +1,302 @@
+{
+  "members": [
+    {
+      "id": "1",
+      "name": "Sofi",
+      "fullName": "Sofi (nama lengkap)",
+      "role": "UI Engineer & Analis Sistem",
+      "desk": "A",
+      "bio": "Suka merapikan alur kerja yang berantakan menjadi layar yang mudah dipahami. Biasanya mulai dari wawancara pengguna, lalu turun ke wireframe dan kode.",
+      "skills": [
+        "Vue.js",
+        "Figma",
+        "Analisis Proses Bisnis",
+        "BPMN",
+        "SQL"
+      ],
+      "focus": "Desain antarmuka & analisis kebutuhan",
+      "deskItems": [
+        "kopi",
+        "tanaman",
+        "sticky-note"
+      ],
+      "quote": "Kalau alurnya jelas di kertas, kodenya ikut jelas.",
+      "email": "sofi@contoh.ac.id",
+      "github": "https://github.com/",
+      "linkedin": "https://www.linkedin.com/",
+      "accent": "#5B7C8D",
+      "isDummy": true
+    },
+    {
+      "id": "2",
+      "name": "Erliza",
+      "fullName": "Erliza (nama lengkap)",
+      "role": "Frontend Developer & Data Analyst",
+      "desk": "B",
+      "bio": "Senang membuat data bisa dibaca orang yang bukan analis. Terbiasa menyiapkan basis data, API sederhana, lalu menampilkannya dalam dashboard.",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "Power BI",
+        "MySQL",
+        "Pengujian Black Box"
+      ],
+      "focus": "Integrasi data & pengujian",
+      "deskItems": [
+        "teh",
+        "buku",
+        "headphone"
+      ],
+      "quote": "Data yang benar di tempat yang tepat itu sudah setengah solusi.",
+      "email": "erliza@contoh.ac.id",
+      "github": "https://github.com/",
+      "linkedin": "https://www.linkedin.com/",
+      "accent": "#8A6A9E",
+      "isDummy": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "memberId": "1",
+      "title": "SIMINV — Sistem Inventaris Aset Kantor",
+      "summary": "Aplikasi web pencatatan aset kantor lengkap dengan peminjaman dan riwayat perawatan.",
+      "category": "Aplikasi Web",
+      "tech": [
+        "Vue.js",
+        "Laravel",
+        "MySQL"
+      ],
+      "year": 2025,
+      "context": "Tugas Besar Rekayasa Perangkat Lunak",
+      "background": "Bagian umum di sebuah kantor masih mencatat aset di spreadsheet terpisah per ruangan, sehingga sulit tahu barang mana yang sedang dipinjam atau rusak.",
+      "goals": [
+        "Satu sumber data aset untuk semua ruangan",
+        "Riwayat peminjaman yang bisa dilacak",
+        "Pengingat jadwal perawatan"
+      ],
+      "features": [
+        "Pendaftaran aset dengan kode QR",
+        "Peminjaman & pengembalian",
+        "Laporan aset per ruangan",
+        "Notifikasi jadwal servis"
+      ],
+      "contribution": "Menyusun kebutuhan bersama pengguna, merancang alur peminjaman, dan membangun halaman daftar aset.",
+      "learnings": [
+        "Kebutuhan pengguna sering berubah setelah melihat prototipe pertama",
+        "Pentingnya validasi kode aset agar tidak ganda"
+      ],
+      "outcome": "Prototipe diuji 5 staf; waktu mencari status aset turun dari ±10 menit menjadi kurang dari 1 menit.",
+      "gallery": [
+        "Halaman daftar aset",
+        "Form peminjaman",
+        "Laporan per ruangan"
+      ],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": true,
+      "isDummy": true
+    },
+    {
+      "id": "2",
+      "memberId": "1",
+      "title": "Redesign Aplikasi Presensi Karyawan",
+      "summary": "Studi kasus UX untuk mempercepat presensi harian dan pengajuan izin dari ponsel.",
+      "category": "UI/UX",
+      "tech": [
+        "Figma",
+        "Maze",
+        "System Usability Scale"
+      ],
+      "year": 2025,
+      "context": "Tugas Mata Kuliah Desain Interaksi",
+      "background": "Karyawan mengeluh pengajuan izin butuh 6 langkah dan sering gagal karena form terlalu panjang.",
+      "goals": [
+        "Memangkas langkah pengajuan izin",
+        "Menaikkan skor SUS aplikasi"
+      ],
+      "features": [
+        "Presensi satu ketukan",
+        "Form izin bertahap",
+        "Riwayat presensi bulanan"
+      ],
+      "contribution": "Wawancara 6 pengguna, membuat persona, wireframe, prototipe high-fidelity, dan uji usabilitas.",
+      "learnings": [
+        "Uji usabilitas kecil tetap menemukan masalah besar",
+        "Label tombol yang jelas lebih berpengaruh daripada warna"
+      ],
+      "outcome": "Skor SUS naik dari 58 menjadi 79 pada pengujian prototipe.",
+      "gallery": [
+        "Persona",
+        "Alur lama vs baru",
+        "Prototipe high-fidelity"
+      ],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": false,
+      "isDummy": true
+    },
+    {
+      "id": "3",
+      "memberId": "1",
+      "title": "Pemodelan Proses Bisnis Pengadaan Barang",
+      "summary": "Pemetaan proses as-is dan to-be pengadaan barang dengan BPMN serta rekomendasi sistem.",
+      "category": "Analisis Sistem",
+      "tech": [
+        "BPMN 2.0",
+        "Bizagi",
+        "Draw.io"
+      ],
+      "year": 2024,
+      "context": "Tugas Mata Kuliah Analisis Proses Bisnis",
+      "background": "Proses pengadaan melibatkan 4 bagian dan sering tertahan di tahap persetujuan.",
+      "goals": [
+        "Memetakan proses berjalan",
+        "Menemukan titik tunda",
+        "Mengusulkan proses baru"
+      ],
+      "features": [
+        "Diagram as-is",
+        "Analisis bottleneck",
+        "Diagram to-be dengan persetujuan paralel"
+      ],
+      "contribution": "Memodelkan proses to-be dan menulis rekomendasi kebutuhan sistem.",
+      "learnings": [
+        "Diagram yang rapi memudahkan diskusi dengan pihak non-teknis"
+      ],
+      "outcome": "Simulasi menunjukkan siklus pengadaan bisa dipangkas dari 9 hari menjadi 5 hari.",
+      "gallery": [
+        "Diagram as-is",
+        "Diagram to-be"
+      ],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": false,
+      "isDummy": true
+    },
+    {
+      "id": "4",
+      "memberId": "2",
+      "title": "RuangRapat — Pemesanan Ruang Rapat",
+      "summary": "Aplikasi web untuk memesan ruang rapat tanpa bentrok jadwal.",
+      "category": "Aplikasi Web",
+      "tech": [
+        "Vue.js",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "year": 2025,
+      "context": "Proyek Mata Kuliah Pemrograman Web",
+      "background": "Pemesanan ruang rapat lewat grup chat membuat jadwal sering bentrok.",
+      "goals": [
+        "Kalender ruang yang selalu terbaru",
+        "Mencegah pemesanan ganda"
+      ],
+      "features": [
+        "Kalender ketersediaan",
+        "Validasi bentrok jadwal",
+        "Notifikasi email"
+      ],
+      "contribution": "Membangun kalender ketersediaan, API pemesanan, dan pengujian black box.",
+      "learnings": [
+        "Validasi di sisi server tetap wajib walau sudah ada validasi di form"
+      ],
+      "outcome": "Tidak ada lagi jadwal bentrok selama 3 minggu uji coba di himpunan mahasiswa.",
+      "gallery": [
+        "Kalender ruang",
+        "Form pemesanan",
+        "Email konfirmasi"
+      ],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": true,
+      "isDummy": true
+    },
+    {
+      "id": "5",
+      "memberId": "2",
+      "title": "Dashboard Penjualan UMKM",
+      "summary": "Dashboard Power BI untuk memantau penjualan harian dan stok sebuah UMKM kopi.",
+      "category": "Data & BI",
+      "tech": [
+        "Power BI",
+        "Excel",
+        "DAX"
+      ],
+      "year": 2024,
+      "context": "Tugas Mata Kuliah Business Intelligence",
+      "background": "Pemilik usaha membaca laporan penjualan dari tumpukan nota dan spreadsheet harian.",
+      "goals": [
+        "Ringkasan penjualan dalam satu layar",
+        "Peringatan stok menipis"
+      ],
+      "features": [
+        "Tren penjualan mingguan",
+        "Produk terlaris",
+        "Indikator stok"
+      ],
+      "contribution": "Membersihkan data 6 bulan, membuat model data, dan merancang visualisasi.",
+      "learnings": [
+        "Membersihkan data memakan waktu paling lama",
+        "Pemilik usaha butuh angka, bukan grafik yang rumit"
+      ],
+      "outcome": "Pemilik bisa mengecek kondisi toko dalam 2 menit setiap pagi.",
+      "gallery": [
+        "Halaman ringkasan",
+        "Analisis produk"
+      ],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": true,
+      "isDummy": true
+    },
+    {
+      "id": "6",
+      "memberId": "2",
+      "title": "Perancangan Basis Data Klinik Pratama",
+      "summary": "ERD dan implementasi basis data rekam medis sederhana untuk klinik pratama.",
+      "category": "Basis Data",
+      "tech": [
+        "MySQL",
+        "ERD",
+        "Normalisasi"
+      ],
+      "year": 2024,
+      "context": "Tugas Besar Sistem Basis Data",
+      "background": "Data pasien klinik tersebar di buku register dan sulit ditelusuri saat kunjungan ulang.",
+      "goals": [
+        "Struktur data pasien yang ternormalisasi",
+        "Query riwayat kunjungan yang cepat"
+      ],
+      "features": [
+        "ERD 12 entitas",
+        "Normalisasi hingga 3NF",
+        "Stored procedure laporan kunjungan"
+      ],
+      "contribution": "Merancang ERD, normalisasi, dan menulis query laporan.",
+      "learnings": [
+        "Normalisasi berlebihan bisa memperlambat laporan; perlu kompromi"
+      ],
+      "outcome": "Laporan kunjungan bulanan dibuat dari satu query, bukan rekap manual.",
+      "gallery": [
+        "ERD",
+        "Skema tabel"
+      ],
+      "demoUrl": "",
+      "repoUrl": "",
+      "featured": false,
+      "isDummy": true
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "refNo": "KBK/2026/0001",
+      "name": "Contoh Pengunjung",
+      "email": "pengunjung@contoh.com",
+      "topic": "Kolaborasi",
+      "message": "Halo, ini pesan contoh agar kotak masuk tidak kosong saat pertama dibuka.",
+      "createdAt": "2026-11-17T08:00:00.000Z"
+    }
+  ]
+}
